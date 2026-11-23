@@ -1,0 +1,33 @@
+{
+    "VisitTime": {
+        "ColumnLocalHour": "當地時間：小時（訪問開始）",
+        "ColumnLocalMinute": "當地時間：分鐘（訪問開始）",
+        "ColumnLocalTime": "當地時間",
+        "ColumnServerHour": "伺服器時間：小時",
+        "ColumnSiteHour": "網站時間：小時",
+        "ColumnUTCMinute": "UTC 時間：分鐘",
+        "ColumnVisitEndSiteHour": "網站時間：小時（最後一次動作）",
+        "ColumnVisitEndUTCDate": "UTC 時間：日期（最後一次動作）",
+        "ColumnVisitEndUTCDayOfMonth": "UTC 時間：當月第幾天（最後一次動作）",
+        "ColumnVisitEndUTCDayOfWeek": "UTC 時間：星期幾（最後一次動作）",
+        "ColumnVisitEndUTCDayOfYear": "UTC 時間：當年第幾天（最後一次動作）",
+        "ColumnVisitEndUTCMinute": "UTC 時間：分鐘（最後一次動作）",
+        "ColumnVisitEndUTCMonth": "UTC 時間：月（最後一次動作）",
+        "ColumnVisitEndUTCQuarter": "UTC 時間：季（最後一次動作）",
+        "ColumnVisitEndUTCSecond": "UTC 時間：秒（最後一次動作）",
+        "ColumnVisitEndUTCWeekOfYear": "UTC 時間：當年第幾週（最後一次動作）",
+        "ColumnVisitEndUTCYear": "UTC 時間：年（最後一次動作）",
+        "ColumnVisitStartSiteHour": "網站時間：小時（訪問開始）",
+        "ColumnVisitStartUTCMinute": "UTC 時間：分鐘（訪問開始）",
+        "DayOfWeek": "星期幾",
+        "LocalTime": "依當地時間劃分的訪問數",
+        "PluginDescription": "報告訪客瀏覽你的網站或應用程式時的當地時間與伺服器時間。",
+        "SiteTime": "依網站時區劃分的每小時訪問數",
+        "SubmenuTimes": "訪問時段",
+        "TimesSubcategoryHelp": "「訪問時段」區段顯示人們何時訪問你的網站。熱門的當地時間有助於你依訪客的生活作息調整網站，而最熱門的伺服器時間則反映出技術層面的負載需求。",
+        "VisitsByDayOfWeek": "依星期幾劃分的訪問數",
+        "WidgetByDayOfWeekDocumentation": "這個圖表顯示你的網站在星期中每一天收到的訪問數。",
+        "WidgetLocalTimeDocumentation": "這個圖表顯示訪問發生時，%1$s訪客所在時區%2$s的當地時間。",
+        "WidgetSiteTimeDocumentation": "此圖表顯示訪問發生時，%1$s網站所在時區%2$s的時間。"
+    }
+}

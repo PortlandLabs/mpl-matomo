@@ -1,0 +1,53 @@
+// The bars take their colour from the surrounding text, so they work on any surface.
+// plugins/Morpheus/images/loading.svg is the same spinner for the few places that can only
+// take a background-image - it can't inherit, so its grey is baked in.
+.matomo-loader {
+  width: 16px;
+  height: 11px;
+  display: inline-block;
+  position: relative;
+
+  span {
+    background: currentColor;
+    position: absolute;
+    top: 2px;
+    animation: matomo-loader 1s infinite ease-in-out;
+    width: 2px;
+    height: 5px;
+    display: inline-block;
+    // Part of the bar, not an outline - with content-box it makes 2x5 into the 4x7 the
+    // keyframes below grow to 4x11. Dropping it would need those numbers reworked.
+    border: 1px solid currentColor;
+    box-sizing: content-box;
+    opacity: .4;
+
+    &:nth-child(1) {
+      left: 0;
+      display: inline-block;
+    }
+
+    &:nth-child(2) {
+      left: 6px;
+      display: inline-block;
+      animation-delay: 0.15s;
+    }
+
+    &:nth-child(3) {
+      left: 12px;
+      animation-delay: 0.35s;
+      display: inline-block;
+    }
+  }
+}
+
+@keyframes matomo-loader {
+  0%, 75%, 100% {
+    top: 2px;
+    height: 5px;
+  }
+  25% {
+    top: 0;
+    height: 9px;
+    opacity: .7;
+  }
+}

@@ -1,0 +1,38 @@
+.dataTablePaginationControl {
+  display: flex;
+  align-items: center;
+  // Both children stay in the flow, so the selector drops onto a line of its own rather than
+  // coming to rest on top of the pagination.
+  flex-wrap: wrap;
+  // The row's only spacing. Being counted when the row is measured, it is also what makes the
+  // selector wrap before it can meet the pagination.
+  column-gap: 16px;
+  row-gap: 8px;
+
+  // Materialize's `.row` carries a clearfix, which a flex row has no use for. Left alone it counts
+  // as an item and claims a gap of its own after the selector.
+  &::after {
+    display: none;
+  }
+
+  // Legacy spacing of its own, which would offset the row's inset and shift the line as the links
+  // come and go.
+  .dataTablePages {
+    margin: 0;
+  }
+
+  .limitSelection {
+    margin-left: auto;
+  }
+}
+
+// Only lines that carry the control, which is twice as tall as the text beside it.
+.dataTablePaginationControl--withLimit {
+  @_controlHeight: 38px;
+  @_gap: 20px;
+
+  // The selector's contents arrive from JavaScript once the table has loaded; without this the
+  // row would grow under it.
+  min-height: @_controlHeight;
+  padding-bottom: @_gap - 4px;
+}

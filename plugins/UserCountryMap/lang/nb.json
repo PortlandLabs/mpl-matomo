@@ -1,0 +1,28 @@
+{
+    "UserCountryMap": {
+        "AndNOthers": "og %s andre",
+        "Cities": "Byer",
+        "Countries": "Land",
+        "DaysAgo": "%s dager siden",
+        "GoalConversions": "%s målkonverteringer",
+        "HoursAgo": "%s timer siden",
+        "MinutesAgo": "%s minutter siden",
+        "NoVisit": "Ingen besøk",
+        "NoVisitsInfo": "Ingen besøk vises, fordi ingen besøk i denne perioden har riktig geoposisjonsinformasjon (breddegrad og lengdegrad).",
+        "NoVisitsInfo2": "Løs dette ved å bruke en GeoIP-tilbyder for geoposisjonering med en GeoIP-database på bynivå. (Selv om det er lite sannsynlig) kan det fortsatt være umulig å geoposisjonere enkelte IP-adresser.",
+        "None": "Ingen",
+        "PluginDescription": "Dette tillegget gir deg miniprogrammene «Kart over besøkende» og «Sanntidskart». Merk: krever at «UserCountry»-tillegget er aktivert.",
+        "RealTimeMap": "Sanntidskart",
+        "RealTimeMapHelp": "Viser posisjonen til besøkende på nettstedet de siste 30 minuttene og blinker for nye. Nye besøk vises som store oransje bobler, og eldre som mindre grå. Kartet oppdateres hvert femte sekund.",
+        "Regions": "Regioner",
+        "Searches": "%s søk",
+        "SecondsAgo": "%s sekunder siden",
+        "ShowingVisits": "Geoposisjonerte besøk de siste",
+        "Unlocated": "<b>%1$s</b> %2$s av besøkene fra %3$s kunne ikke geoposisjoneres.",
+        "VisitorMap": "Kart over besøkende",
+        "WithUnknownCity": "%s fra ukjente byer",
+        "WithUnknownRegion": "%s fra ukjente regioner",
+        "WorldWide": "Hele verden",
+        "map": "kart"
+    }
+}

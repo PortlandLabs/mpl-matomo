@@ -1,0 +1,25 @@
+{
+    "VisitorInterest": {
+        "BetweenXYMinutes": "%1$s–%2$s min",
+        "BetweenXYSeconds": "%1$s–%2$s s",
+        "ColumnPagesPerVisit": "Stránek za návštěvu",
+        "ColumnPercentageVisitsDocumentation": "Procentní podíl návštěv, při nichž návštěvníci dosáhli uvedeného celkového počtu návštěv.",
+        "ColumnVisitDuration": "Doba návštěvy",
+        "Engagement": "Zapojení",
+        "NPages": "%s stránek",
+        "OnePage": "1 stránka",
+        "PluginDescription": "Zájem návštěvníků: počet zobrazených stránek, čas strávený na webu, počet dnů od poslední návštěvy a další údaje.",
+        "VisitNum": "Číslo návštěvníka",
+        "VisitsByDaysSinceLast": "Návštěvy po dnech od posledního navštívení",
+        "VisitsPerDuration": "Doba zobrazení na návštěvníka",
+        "VisitsPerNbOfPages": "Počet stránek na návštěvníka",
+        "WidgetLengths": "Doba návštěv",
+        "WidgetLengthsDocumentation": "Počet návštěv s určitou celkovou délkou. Přehled se zpočátku zobrazuje jako mrak značek, v němž jsou častější délky znázorněny větším písmem.",
+        "WidgetPages": "Stránek za návštěvu",
+        "WidgetPagesDocumentation": "Počet návštěv s určitým počtem zobrazení stránek. Přehled se zpočátku zobrazuje jako mrak značek, v němž jsou častější počty stránek znázorněny větším písmem.",
+        "WidgetVisitsByDaysSinceLast": "Návštěvy po dnech od posledního navštívení",
+        "WidgetVisitsByDaysSinceLastDocumentation": "Počet návštěv vracejících se návštěvníků, jejichž poslední návštěva proběhla před určitým počtem dnů.",
+        "WidgetVisitsByNumDocumentation": "Počet návštěvníků, kteří dosáhli své N. návštěvy, tj. celkový počet návštěvníků, kteří váš web navštívili alespoň tolikrát.",
+        "visitsByVisitCount": "Návštěvy podle pořadového čísla"
+    }
+}

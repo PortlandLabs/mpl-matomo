@@ -1,0 +1,226 @@
+//colors calendar
+@_calendar_headerBackground: @theme-color-background-contrast;
+
+.ui-datepicker {
+  th,
+  th.ui-datepicker-week-end {
+    background: @_calendar_headerBackground !important;
+    color: #999 !important;
+  }
+
+  .ui-state-default {
+    border-color: @theme-color-border !important;
+  }
+
+  .ui-datepicker-header {
+    background: @_calendar_headerBackground !important;
+    border-color: @color-gray;
+    border-bottom-width: 0;
+  }
+
+  .ui-datepicker-calendar {
+    border: 1px solid @color-gray;
+
+    thead {
+      border-bottom: 1px solid @color-gray;
+    }
+  }
+
+  .ui-datepicker-title select {
+    font-size: 11px;
+  }
+
+  .ui-datepicker-month,
+  .ui-datepicker-year {
+    min-height: 0;
+    background-position: 140%;
+    padding-left: 5px;
+    display: inline-block;
+    color: #666;
+    // #666 falls to ~3:1 against the dark-mode background, so only dark mode
+    // takes the theme colour; light mode keeps the grey it has always had
+    .inDarkMode({
+      color: @theme-color-text;
+    });
+    border: 0;
+    height: 19px;
+    line-height: 19px;
+  }
+}
+
+.ui-datepicker td.ui-datepicker-current-period a.ui-state-default,
+ td .ui-state-active,
+ .ui-datepicker td.ui-datepicker-current-period a.ui-state-active,
+ .ui-datepicker td.ui-datepicker-week-end .ui-state-active,
+ .ui-datepicker td.ui-datepicker-other-month.ui-datepicker-current-period,
+.ui-datepicker td .ui-state-default.ui-state-active:hover {
+  background: @theme-color-text !important;
+}
+
+.ui-datepicker td.ui-datepicker-current-period a.ui-state-default,
+ td .ui-state-active,
+ .ui-datepicker td.ui-datepicker-current-period a.ui-state-active,
+ .ui-datepicker td.ui-datepicker-week-end .ui-state-active,
+ .ui-datepicker td.ui-datepicker-other-month.ui-datepicker-current-period {
+  background: @theme-color-background-base;
+}
+
+.segment-element {
+  .segment-add-row {
+    border-radius: 5px;
+  }
+
+  .segment-content {
+    h3 {
+      font-weight: normal;
+      .font-default(13px, 15px);
+
+      color: @theme-color-text;
+    }
+
+    .segment-add-row > div a span,
+    .segment-add-or > div a span {
+      color: @theme-color-brand;
+      text-shadow: none;
+    }
+
+    .segment-input {
+      // the restyled selects size and type themselves from FieldSelect/
+      // FieldExpandableSelect so they match the site selector; this compact
+      // styling stays for the plain value input
+      select,
+      input:where(:not(.select-dropdown)) {
+        .font-default(12px, 14px);
+
+        color: @theme-color-text;
+        font-weight: 600;
+        margin: 0;
+        height: 32px;
+      }
+    }
+  }
+
+  .segment-top {
+    .font-default(10px, 16px);
+
+    color: @theme-color-text-light;
+    text-transform: uppercase;
+
+    h4 {
+      color: @color-silver-l30;
+      text-transform: uppercase;
+      .font-default(10px, 16px);
+
+      a.dropdown {
+        color: @color-silver-l30;
+        text-transform: uppercase;
+        .font-default(10px, 16px);
+      }
+    }
+
+    a.dropdown {
+      display: inline;
+      color: @theme-color-text;
+      background: url('plugins/Morpheus/images/sort_subtable_desc.png') 100% -2px no-repeat;
+
+      &.ui-autocomplete-input {
+        background-position: 100% -2px;
+      }
+      .font-default(10px, 16px);
+    }
+  }
+
+  .segment-footer {
+    a.delete {
+      color: @theme-color-brand;
+    }
+  }
+}
+
+.available_segments a.dropdown {
+  color: @theme-color-text !important;
+  text-transform: uppercase;
+  .font-default(10px, 12px);
+}
+
+#periodString {
+  label.selected-period-label {
+    text-decoration: none !important;
+  }
+
+  h6 {
+    .font-default(13px, 16px);
+
+    font-weight: normal;
+    color: @theme-color-text;
+  }
+
+  #periodMore {
+    .period-range {
+      .ui-datepicker-header {
+        background: red;
+      }
+    }
+  }
+}
+
+#header_message {
+  height: auto;
+}
+
+.ui-menu {
+  .ui-menu-item {
+    > .ui-menu-item-wrapper {
+      color: @color-silver-l20;
+      .font-default(10px, 18px);
+      margin: 0;
+      padding: 2px;
+    }
+  }
+}
+
+.loadingPiwikBelow,
+.loadingPiwik {
+  .font-default(13px, 13px);
+
+  font-weight: normal;
+}
+
+.annotations {
+  table {
+    td {
+      .font-default(12px, 14px) !important;
+
+      color: @theme-color-text;
+      padding: 6px 5px;
+    }
+  }
+}
+
+//reports box
+.reports {
+  border: 1px solid @color-gray;
+  .border-radius(6px);
+
+  h2 {
+    background: @theme-color-background-tinyContrast;
+    border-bottom: 1px solid @color-gray;
+    padding: 11px 15px 10px;
+  }
+}
+
+.jqplot-seriespicker-popover {
+  box-shadow: none;
+}
+
+table.dataTable tr td .dataTableRowActions {
+  a.rightmost,
+ a {
+    margin: 6px 0 6px 0;
+    padding: 0 4px 0 0;
+  }
+}
+
+table.dataTable th .columnDocumentation {
+  color: @color-silver-l90;
+}
