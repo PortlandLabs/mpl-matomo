@@ -1,0 +1,12 @@
+{
+    "Marketplace": {
+        "ActionActivatePlugin": "הפעל תוסף",
+        "ActionInstall": "להתקין",
+        "ActivateLicenseKey": "הפעל",
+        "Authors": "כותבים",
+        "CategorySecurity": "אבטחה",
+        "Home": "בית",
+        "PluginKeywords": "מילות מפתח",
+        "PluginVersionInfo": "%1$s מתוך %2$s"
+    }
+}

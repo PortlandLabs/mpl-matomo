@@ -1,0 +1,26 @@
+{% extends '@CoreUpdater/layout.twig' %}
+
+{% block content %}
+
+    <div class="header">
+        <h1>{{ 'CoreUpdater_UpdateErrorTitle'|translate }}</h1>
+    </div>
+
+    <div class="content" style="text-align:left;">
+
+        <div class="alert alert-warning">
+            {{ 'CoreUpdater_UpdateUsingHttpsFailed'|translate }}<br/>
+            <em>{{ error }}</em>
+        </div>
+
+        <p>{{ 'CoreUpdater_UpdateUsingHttpsFailedHelp'|translate }}</p>
+
+        <p>{{ 'CoreUpdater_UpdateUsingHttpsFailedForceHttpInfo'|translate(externallink("https://matomo.org/faq/faq-how-to-disable-https-for-matomo-org-and-api-matomo-org-requests"), "</a>")|raw }}</p>
+
+    </div>
+
+    <div class="footer">
+        <a href="index.php">{{ 'General_ContinueToPiwik'|translate }}</a>
+    </div>
+
+{% endblock %}

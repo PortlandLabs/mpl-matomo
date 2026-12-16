@@ -1,0 +1,19 @@
+.anonymizeLogData {
+  .icon-minus {
+    cursor: pointer;
+    z-index: 10;
+    // the restyled select ends in a border rather than a thin underline, so the icon needs
+    // real space beside it instead of sitting against the edge of the control
+    margin-left: 8px;
+  }
+
+  .innerFormField {
+    width: 100%;
+    width: ~"calc(100% - 0.75rem)";
+
+    .form-group.row {
+      margin-top: 2px;
+      margin-bottom: 2px;
+    }
+  }
+}

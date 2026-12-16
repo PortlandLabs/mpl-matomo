@@ -1,0 +1,33 @@
+{
+    "VisitTime": {
+        "ColumnLocalHour": "Lokal tid — time (besøksstart)",
+        "ColumnLocalMinute": "Lokal tid — minutt (besøksstart)",
+        "ColumnLocalTime": "Lokaltid",
+        "ColumnServerHour": "Tjenertid — time",
+        "ColumnSiteHour": "Nettstedstid — time",
+        "ColumnUTCMinute": "Tid i UTC — minutt",
+        "ColumnVisitEndSiteHour": "Nettstedstid — time (tidspunkt for siste handling)",
+        "ColumnVisitEndUTCDate": "Tid i UTC — dato (tidspunkt for siste handling)",
+        "ColumnVisitEndUTCDayOfMonth": "Tid i UTC — dag i måneden (tidspunkt for siste handling)",
+        "ColumnVisitEndUTCDayOfWeek": "Tid i UTC — dag i uken (tidspunkt for siste handling)",
+        "ColumnVisitEndUTCDayOfYear": "Tid i UTC — dag i året (tidspunkt for siste handling)",
+        "ColumnVisitEndUTCMinute": "Tid i UTC — minutt (tidspunkt for siste handling)",
+        "ColumnVisitEndUTCMonth": "Tid i UTC — måned (tidspunkt for siste handling)",
+        "ColumnVisitEndUTCQuarter": "Tid i UTC — kvartal (tidspunkt for siste handling)",
+        "ColumnVisitEndUTCSecond": "Tid i UTC — sekund (tidspunkt for siste handling)",
+        "ColumnVisitEndUTCWeekOfYear": "Tid i UTC — uke i året (tidspunkt for siste handling)",
+        "ColumnVisitEndUTCYear": "Tid i UTC — år (tidspunkt for siste handling)",
+        "ColumnVisitStartSiteHour": "Nettstedstid — time (besøksstart)",
+        "ColumnVisitStartUTCMinute": "Tid i UTC — minutt (besøksstart)",
+        "DayOfWeek": "Dag i uken",
+        "LocalTime": "Besøk pr. lokaltid",
+        "PluginDescription": "Rapporterer lokal tid og tjenertid når dine besøkende ser ditt nettsted eller program.",
+        "SiteTime": "Besøk per time i sidens tidssone",
+        "SubmenuTimes": "Tider",
+        "TimesSubcategoryHelp": "«Tider»-delen viser når folk besøker nettstedet ditt. De mest populære lokale tidene hjelper deg å tilpasse nettstedet til hverdagen deres. De mest populære tjenertidene viser den tekniske belastningen.",
+        "VisitsByDayOfWeek": "Besøk etter ukedag",
+        "WidgetByDayOfWeekDocumentation": "Denne grafen viser antall besøk nettstedet ditt mottatt på de ulike dagene i uken.",
+        "WidgetLocalTimeDocumentation": "Denne grafen viser hvilken tid det var i %1$s de besøkendes tidssoner %2$s da besøkene skjedde.",
+        "WidgetSiteTimeDocumentation": "Diagrammet viser hvilken tid det var i %1$ssidens tidssone%2$s under besøkene."
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "UserLanguage": {
+        "BrowserLanguage": "Nettleserspråk",
+        "LanguageCode": "Språkkode",
+        "PluginDescription": "Rapporterer hovedspråket i nettleserne til de besøkende.",
+        "getLanguageCodeDocumentation": "Viser hvilken eksakt språkkode nettleseren til den besøkende er satt til. (f.eks. «Tysk — Østerrike (de-at)»)",
+        "getLanguageDocumentation": "Viser hvilket språk nettleserne til de besøkende bruker. (f.eks. «fransk»)"
+    }
+}

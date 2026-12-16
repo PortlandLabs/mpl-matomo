@@ -1,0 +1,65 @@
+.quick-access {
+  position: relative;
+  box-shadow: none;
+  border: 0;
+  border-radius: 8px;
+  width: 200px;
+
+  .quickAccessInside {
+    flex: auto;
+  }
+
+  li {
+    font-size: 14px;
+  }
+
+  li a {
+    padding: 10px 19px;
+    display: inline-block;
+    text-decoration: none;
+    word-break: break-all;
+    color: @theme-color-text-lighter;
+  }
+
+  .quickAccessInside .quickAccessDropdown.dropdown {
+    padding: 8px;
+    border-radius: 8px;
+    margin-top: 5px;
+    width: 200px;
+    max-height: 75vh;
+    overflow: auto;
+    box-shadow: 0 10px 40px 0 rgba(165, 177, 202, 0.30), 0 0 3px 0 rgba(165, 177, 202, 0.30);
+    @media all and (max-width: 992px) {
+      width: 100%;
+    }
+   }
+
+  .selected {
+    background-color: @theme-color-background-tinyContrast !important;
+    border-radius: 8px;
+  }
+  .quick-access-category {
+    text-align: left !important;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 8px;
+    cursor: pointer;
+  }
+  .result {
+    cursor: pointer;
+    font-weight: normal;
+  }
+  .quick-access-category:hover {
+    background: none !important;
+  }
+  .no-result {
+    padding: 10px 19px;
+    cursor: default;
+  }
+  .websiteCategory {
+    cursor: default;
+  }
+  li.quick-access-help a {
+    word-break: break-word;
+  }
+}

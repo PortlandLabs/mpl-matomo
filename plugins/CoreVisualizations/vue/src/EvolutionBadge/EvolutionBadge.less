@@ -1,0 +1,61 @@
+.evolutionBadge {
+  display: inline-flex;
+  align-items: center;
+  // Fluid pill: font-size scales with the card/column width via cqi, like the metric readout (see
+  // MetricValue.less); icon/height/line-height/padding are em ratios of it so the whole pill scales as
+  // one unit. ~"" escaped so less.php emits the clamp()/cqi verbatim.
+  font-size: ~"clamp(10px, 7.5px + 1.25cqi, 12px)";
+  padding-left: 0.1667em; // 2px
+  padding-right: 0.5em; // 6px
+  border-radius: 40px;
+  font-variant: tabular-nums;
+  line-height: 1.6667; // 20px
+  white-space: nowrap;
+  vertical-align: middle;
+  height: 1.6667em; // 20px
+
+  .evolutionBadge__icon {
+    display: inline-flex;
+    flex: none;
+    width: 1.3333em; // 16px
+    height: 1.3333em;
+
+    svg {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+  }
+
+  // The theme colours resolve to a CSS var(--...), which Less colour functions (lighten/darken)
+  // can't operate on, so each pill gets its opaque tint from CSS color-mix() instead: mixed toward
+  // white on the light surface, toward black on the dark one.
+  &.evolutionBadge--positive {
+    color: @theme-color-positive;
+    background-color: color-mix(in srgb, @theme-color-positive 9%, white);
+  }
+
+  &.evolutionBadge--negative {
+    color: @theme-color-negative;
+    background-color: color-mix(in srgb, @theme-color-negative 5%, white);
+  }
+
+  &.evolutionBadge--neutral {
+    color: @theme-color-neutral;
+    background-color: color-mix(in srgb, @theme-color-neutral 5%, white);
+  }
+
+  .inDarkMode({
+    &.evolutionBadge--positive {
+      background-color: color-mix(in srgb, @theme-color-positive 30%, black);
+    }
+
+    &.evolutionBadge--negative {
+      background-color: color-mix(in srgb, @theme-color-negative 18%, black);
+    }
+
+    &.evolutionBadge--neutral {
+      background-color: color-mix(in srgb, @theme-color-neutral 14%, black);
+    }
+  });
+}
